@@ -144,8 +144,12 @@
     <ClCompile Include="[动态转移]-线性dp.c" />
     <ClCompile Include="[图论]-链式前向星+BFS.c" />
     <ClCompile Include="[树]-树和二叉树的定义.c" />
+    <ClCompile Include="[滑动窗口]-不定长.c" />
+    <ClCompile Include="[线性表]-单链表.c" />
+    <ClCompile Include="[线性表]-顺序表.c" />
     <ClCompile Include="[背包]-01背包.c" />
     <ClCompile Include="[背包]-完全背包.c" />
+    <ClCompile Include="散链表-拉链法.c" />
     <ClCompile Include="栈.c" />
     <ClCompile Include="空白骨架.c" />
     <ClCompile Include="递归.c" />

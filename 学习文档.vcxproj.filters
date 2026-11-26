@@ -45,5 +45,17 @@
     <ClCompile Include="[动态转移]-滑动窗口.c">
       <Filter>源文件</Filter>
     </ClCompile>
+    <ClCompile Include="[滑动窗口]-不定长.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="散链表-拉链法.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="[线性表]-顺序表.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="[线性表]-单链表.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
   </ItemGroup>
 </Project>
