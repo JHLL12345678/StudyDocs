@@ -72,5 +72,8 @@
     <ClCompile Include="是否可以传输函数的地址.c">
       <Filter>源文件</Filter>
     </ClCompile>
+    <ClCompile Include="[堆]-大小堆.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
   </ItemGroup>
 </Project>

@@ -145,6 +145,7 @@
     <ClCompile Include="[图]-最小生成树.c" />
     <ClCompile Include="[图]-深度优先搜索.c" />
     <ClCompile Include="[图论]-链式前向星+BFS.c" />
+    <ClCompile Include="[堆]-大小堆.cpp" />
     <ClCompile Include="[树]-并查集.c" />
     <ClCompile Include="[树]-树和二叉树的定义.c" />
     <ClCompile Include="[滑动窗口]-不定长.c" />
