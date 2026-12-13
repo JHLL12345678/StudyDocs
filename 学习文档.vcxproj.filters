@@ -57,5 +57,20 @@
     <ClCompile Include="[线性表]-单链表.c">
       <Filter>源文件</Filter>
     </ClCompile>
+    <ClCompile Include="快速幂.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="[树]-并查集.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="[图]-深度优先搜索.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="[图]-最小生成树.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="是否可以传输函数的地址.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
   </ItemGroup>
 </Project>
