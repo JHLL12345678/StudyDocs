@@ -75,5 +75,8 @@
     <ClCompile Include="[堆]-大小堆.cpp">
       <Filter>源文件</Filter>
     </ClCompile>
+    <ClCompile Include="[图]-Dijkstra算法.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
   </ItemGroup>
 </Project>

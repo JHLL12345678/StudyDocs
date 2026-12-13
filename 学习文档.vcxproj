@@ -142,6 +142,7 @@
     <ClCompile Include="[动态转移]-dp.c" />
     <ClCompile Include="[动态转移]-滑动窗口.c" />
     <ClCompile Include="[动态转移]-线性dp.c" />
+    <ClCompile Include="[图]-Dijkstra算法.cpp" />
     <ClCompile Include="[图]-最小生成树.c" />
     <ClCompile Include="[图]-深度优先搜索.c" />
     <ClCompile Include="[图论]-链式前向星+BFS.c" />
